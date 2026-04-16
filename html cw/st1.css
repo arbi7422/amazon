@@ -1,0 +1,42 @@
+*{
+margin: 0%;
+padding: 0%;
+box-sizing: border-box;
+}
+body{
+    
+}
+.container {
+    min-height: 100vh;
+    border: 10px rgb(27, 25, 104) solid;
+    background-color: rgb(195, 200, 223);
+}
+.images img{
+    height: 300px;
+    width: 160px;
+    margin-left: 70px;
+    margin-top: 20px;
+    border-radius: 50%;
+    
+}
+.top_section{
+    display: flex;
+    justify-content:  space-between;
+    
+    
+}
+#text1{
+    margin-top: 10%;
+    margin-right: 50%;
+}
+
+#text2{
+    font-size: xx-large;
+    font-style: normal;
+    margin-left: 70px ;
+    font-weight: lighter;
+}
+#text2 p{
+ width: 100%;
+
+}
